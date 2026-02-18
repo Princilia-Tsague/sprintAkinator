@@ -1,6 +1,6 @@
 #home_page {
-    min-height: calc(100vh - 120px); // Ajuste selon la taille de ton header/footer
-    background: $background; // Dégradé fidèle à l'image
+    min-height: calc(100vh - 120px); 
+    background: $background; 
     padding: 2rem;
 
     .home-image {
@@ -9,14 +9,14 @@
         img {
             width: 100%;
             height: auto;
-            max-width: 350px; // Taille sur mobile
+            max-width: 350px;
             
             @include tablet {
-                max-width: 450px; // Taille sur tablette
+                max-width: 450px; 
             }
             
             @include desktop {
-                max-width: 550px; // Taille sur grand écran
+                max-width: 550px; 
             }
         }
     }
@@ -29,16 +29,16 @@
         text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
 
         @include tablet {
-            font-size: 5rem; // Taille tablette
+            font-size: 5rem; 
         }
         
         @include desktop {
-            font-size: 5rem; // Taille desktop identique au modèle
+            font-size: 5rem; 
         }
     }
 
     .btn-home {
-        background-color: $primary; // Le vert de tes boutons
+        background-color: $primary;
         color: $white;
         padding: 1.2rem 2.5rem;
         border-radius: 8px;
